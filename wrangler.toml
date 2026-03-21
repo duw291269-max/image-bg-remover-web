@@ -1,0 +1,13 @@
+name = "image-bg-remover-web"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# 环境变量配置（在 Cloudflare Dashboard 中添加实际的 API Key）
+
+# 允许的环境变量
+[env.production.vars]
+REMOVE_BG_API_KEY = ""
+
+[env.preview.vars]
+REMOVE_BG_API_KEY = ""
